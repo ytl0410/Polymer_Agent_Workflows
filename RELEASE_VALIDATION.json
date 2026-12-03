@@ -1,0 +1,76 @@
+{
+  "scope": "Three source-only workflows; no licensed or private payload",
+  "release_stamp": "20261202_230253",
+  "timezone": "America/Chicago",
+  "validated_at": "2026-12-02T23:06:32-06:00",
+  "baseline_zip_sha256": "417ca8e227a3c11ac272c553cccb4b9b32d4c87389a11d90b25e27a63179e4af",
+  "comparison_scope": "Previous source release, not original cluster working trees",
+  "distribution_files": 73,
+  "exact_inventory": "Previous 71 files plus DEPENDENCIES.md and MAINTENANCE.md",
+  "production_delta": "Only the listed prose fields changed; AST identical when reverting those strings; all other task files byte-identical",
+  "changed_agent_strings": {
+    "Task1_SinglePolymer/test_1.py": [
+      {
+        "field": "system_message",
+        "line": 33
+      },
+      {
+        "field": "system_message",
+        "line": 70
+      },
+      {
+        "field": "system_message",
+        "line": 229
+      }
+    ],
+    "Task2_DirectScreening/test.py": [
+      {
+        "field": "system_message",
+        "line": 381
+      },
+      {
+        "field": "description",
+        "line": 563
+      }
+    ],
+    "Task3_AdaptedScreening/02_finetune_and_screen/test.py": [
+      {
+        "field": "system_message",
+        "line": 297
+      },
+      {
+        "field": "system_message",
+        "line": 388
+      },
+      {
+        "field": "description",
+        "line": 598
+      }
+    ]
+  },
+  "existing_audit": "passed",
+  "supplementary_private_identifier_and_literal_secret_scan": "passed; pattern checks, not a guarantee",
+  "python_syntax_files": 43,
+  "bash_syntax_files": 19,
+  "tests": {
+    "command": "python -B -m unittest discover -s tests -v",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "Four output/guard tests and one synthetic selection test; no real candidate library",
+    "observed_warnings": [
+      "RDKit legacy Morgan API deprecation",
+      "joblib CPU count probe fell back to logical cores"
+    ]
+  },
+  "test_python_version": "3.10.19",
+  "not_run": [
+    "Azure agents",
+    "inference with research weights",
+    "training",
+    "library screening",
+    "Slurm",
+    "DFT",
+    "MD"
+  ]
+}

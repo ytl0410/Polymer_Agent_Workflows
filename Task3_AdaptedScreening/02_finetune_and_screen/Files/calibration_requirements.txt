@@ -1,0 +1,7 @@
+# Tested inference environment; use separately from the TensorFlow environment.
+scikit-learn==1.9.0
+joblib==1.5.3
+numpy==2.4.6
+scipy==1.18.0
+pandas==3.0.5
+rdkit==2026.3.3
